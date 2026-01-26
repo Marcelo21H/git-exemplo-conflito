@@ -1,2 +1,4 @@
 Comida fria
-Comida fresca
+comida quente
+comida estragada
+comida envenenada
