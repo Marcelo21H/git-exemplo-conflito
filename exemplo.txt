@@ -6,3 +6,7 @@ comida podre
 comida horrivel
 carne crua
 carne malpassada
+comida horrível
+gizado
+sopa
+arroz
