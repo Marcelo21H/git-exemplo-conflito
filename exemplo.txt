@@ -4,3 +4,5 @@ comida estragada
 comida envenenada
 comida podre
 comida horrivel
+carne crua
+carne malpassada
