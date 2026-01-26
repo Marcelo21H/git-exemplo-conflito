@@ -2,7 +2,6 @@ Comida fria
 comida quente
 comida estragada
 comida envenenada
-comida podre
 comida horrivel
 carne crua
 carne malpassada
@@ -11,4 +10,4 @@ gizado
 sopa
 arroz
 peixe frito
-
+abacaxia
