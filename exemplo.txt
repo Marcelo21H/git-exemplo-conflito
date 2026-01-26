@@ -2,3 +2,5 @@ Comida fria
 comida quente
 comida estragada
 comida envenenada
+comida podre
+comida horrivel
