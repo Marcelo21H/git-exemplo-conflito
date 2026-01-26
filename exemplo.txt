@@ -3,4 +3,7 @@ comida quente
 comida estragada
 comida envenenada
 comida podre
-comida horrivel
+comida horrível
+gizado
+sopa
+arroz
